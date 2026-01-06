@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MY TODO LIST</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>📝 My Todo List</h2>
+
+    <div class="input-area">
+        <input type="text" id="taskInput" placeholder="Enter your task...">
+        <button class="calendar-btn" onclick="openCalendar()">📅</button>
+        <input type="date" id="dateInput">
+        <button class="add" onclick="addTask()">Add</button>
+    </div>
+
+    <div class="controls">
+        <select id="filter" onchange="renderTasks()">
+            <option value="all">All</option>it
+            <option value="completed">Completed</option>
+            <option value="pending">Pending</option>
+        </select>
+
+        <select id="sort" onchange="renderTasks()">
+            <option value="added">Added</option>
+            <option value="due">Due Date</option>
+        </select>
+    </div>
+
+    <ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
